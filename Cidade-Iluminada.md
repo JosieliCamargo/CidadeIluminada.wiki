@@ -80,7 +80,7 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 | Administrador | Administrador do sistema. |
 
 ## 3.2 REQUISITOS FUNCIONAIS
-|RF 01: O sistema deve permitir a captura de informação externas obtidas pelo 
+RF 01: O sistema deve permitir a captura de informação externas obtidas pelo 
  mapeamento feito por drone|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
@@ -110,11 +110,11 @@ DATA NASCIMENTO:|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-| RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário.|
+ RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário.
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguinte
+RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguinte
 campos:
 RAZÃO SOCIAL:
 CNPJ:
