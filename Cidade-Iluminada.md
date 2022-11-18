@@ -76,12 +76,12 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 | *Ator* | *Descrição* |
 | ----------- | ----------- |
 | Órgão público | Prefeituras. |
-| ÚSUARIO COMUM | População em geral. |
+| Usuário Comum | População em geral. |
 | Administrador | Administrador do sistema. |
 
 ## 3.2 REQUISITOS FUNCIONAIS
-RF 01: O sistema deve permitir a captura de informação externas obtidas pelo 
-mapeamento feito por drone
+|RF 01: O sistema deve permitir a captura de informação externas obtidas pelo 
+mapeamento feito por drone|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
@@ -125,8 +125,8 @@ ENDEREÇO:|
 
 
 ## 3.3 REQUISITOS NÃO FUNCIONAIS
-RNFT 01: O sistema deve ser desenvolvido utilizando plataforma web para o órgão público
- e versão mobile para usuário comum
+|RNFT 01: O sistema deve ser desenvolvido utilizando plataforma web para o órgão público
+ e versão mobile para usuário comum|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
