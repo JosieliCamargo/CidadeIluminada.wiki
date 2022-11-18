@@ -37,9 +37,10 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
-1.**Especificação de Requisitos**
+
 ![Camban](https://github.com/JosieliCamargo/imagens/blob/main/Captura%20de%20Tela%20(34).png)
 
+1.**Especificação de Requisitos**
 ·Engenharia de Sistema 
 
 ·Análise de Requisitos 
