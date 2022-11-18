@@ -34,29 +34,29 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
 1.**Especificação de Requisitos**
 
-. Engenharia de Sistema 
+·Engenharia de Sistema 
 
-.Análise de Requisitos 
+·Análise de Requisitos 
  
-.Especificação de Sistema
+·Especificação de Sistema
 
 2.**Projeto de Sistema**
 
-.Projeto Arquitetural
+·Projeto Arquitetural
 
-.Projeto de Interface
+·Projeto de Interface
 
-.Projeto Detalhado
+·Projeto Detalhado
 
 3.**Programação (Codificação)**
 
-.Codificação
+·Codificação
 
 4.**Verificação e Integração (Verificação)**
 
-.Teste de Unidade e Módulo
+·Teste de Unidade e Módulo
 
-.Integração
+·Integração
 
 5.**Manutenção e Evolução**
 
@@ -105,7 +105,7 @@ ENDEREÇO:
 DATA NASCIMENTO:|
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário.|
+|RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
@@ -150,20 +150,40 @@ ENDEREÇO:|
 
 
 ## 3.4 REGRAS DE NEGÓCIO
-1.O software  somente será entregue ao órgão público que realizar o pagamento.
-             
-2.Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito.
 
-3.As informações serão atualizadas semanalmente para o órgão público.
-                   
-4.O mapeamento será feito através de drones.
-                   
-5.O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.
-                
-6.Tratamento dos dados
-                  
-7.Segurança de dados 
+|RN01- O software somente será entregue ao órgão público que realizar o pagamento|
+| ---------------- |
+|Prioridade: ( ) Desejável ( x ) Essencial ( ) Importante|
 
+
+|RN02- Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito|
+| ---------------- |
+|Prioridade: ( ) Desejável ( x ) Essencial ( ) Importante|
+
+
+|RN03- As informações serão atualizadas semanalmente para o órgão público|
+| ---------------- |
+|Prioridade: ( ) Desejável ( x ) Essencial ( ) Importante|
+
+
+|RN04- O mapeamento será feito através de drones.|
+| ---------------- |
+|Prioridade: ( ) Desejável ( x ) Essencial ( ) Importante|
+
+
+|RN05- O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo|
+| ---------------- |
+|Prioridade: ( ) Desejável ( x ) Essencial ( ) Importante|
+
+
+|RN06- Tratamento dos dados.|
+| ---------------- |
+|Prioridade: ( ) Desejável ( x ) Essencial ( ) Importante|
+
+
+|RN07- Segurança de dados.|
+| ---------------- |
+|Prioridade: ( ) Desejável ( x ) Essencial ( ) Importante|
 
 
 
