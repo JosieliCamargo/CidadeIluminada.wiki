@@ -97,6 +97,7 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
 |RF 05: O sistema deve permitir o cadastro do usuário comum solicitando os seguintes campos:
+| ---------------- |
 NOME COMPLETO:
 CPF:
 EMAIL:
@@ -110,6 +111,7 @@ DATA NASCIMENTO:|
 
 |RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguintes campos:
 RAZÃO SOCIAL:
+| ---------------- |
 CNPJ:
 EMAIL:
 ENDEREÇO:|
