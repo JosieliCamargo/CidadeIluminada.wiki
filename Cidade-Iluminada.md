@@ -109,9 +109,9 @@ DATA NASCIMENTO:|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguintes campos:
-RAZÃO SOCIAL:
+|RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguintes campos:|
 | ---------------- |
+RAZÃO SOCIAL:
 CNPJ:
 EMAIL:
 ENDEREÇO:|
