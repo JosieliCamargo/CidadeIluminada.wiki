@@ -120,20 +120,25 @@ ENDEREÇO:|
 
 ## 3.3 REQUISITOS NÃO FUNCIONAIS
 |RNFT 01: O sistema deve ser desenvolvido utilizando plataforma web para o órgão público e versão mobile para usuário comum|
-| ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+| ---------------- |
+
 |RNFT 02: O front-end da plataforma web deve ser desenvolvido em React, e o back-end em NodeJS|
-| ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+| ---------------- |
+
 |RNFT 03: O sistema deve armazenar os dados em um banco de dados na nuvem (MongoDB atlas)|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+
 |RNF04- RNFT 04:  A interface deve ser agradável e de fácil utilização|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+
 |RNFT 05: O sistema deve permitir autenticação do sistema com login e senha|
 | ---------------- |
 |*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
+
 |RNFT 06: O sistema deve  permitir a redefinição de senha através do email cadastrado|
 | ---------------- |
 |*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
