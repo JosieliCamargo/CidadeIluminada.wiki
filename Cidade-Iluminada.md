@@ -81,7 +81,7 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 
 ## 3.2 REQUISITOS FUNCIONAIS
 RF 01: O sistema deve permitir a captura de informação externas obtidas pelo 
- mapeamento feito por drone
+mapeamento feito por drone
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
