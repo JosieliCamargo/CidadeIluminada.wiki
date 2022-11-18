@@ -87,30 +87,32 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 |RF 02: O sistema deve permitir que usuários sejam cadastrados, classificando-os como:usuário comum ou órgão público| 
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
-|RF 03: O órgão público poderá avaliar os registros fotográficos,submetidos ao sistema, das atividades realizadas pelos usuários|
+
+|RF 03: O órgão público poderá avaliar os registros fotográficos, submetidos ao sistema, das atividades realizadas pelos usuários|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+
 |RF 04: O sistema permitirá ao órgão público o cadastro, a edição e exclusão de eventos do sistema ( verificar os eventos)|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+
 |RF 05: O sistema deve permitir o cadastro do usuário comum solicitando os seguintes campos:
 NOME COMPLETO:
 CPF:
 EMAIL:
 ENDEREÇO:
 DATA NASCIMENTO:|
-
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+
 |RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário.|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
-|RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguinte
-campos:
+
+|RF 07: O sistema deve permitir o cadastro do órgão público solicitando os seguintes campos:
 RAZÃO SOCIAL:
 CNPJ:
 EMAIL:
 ENDEREÇO:|
-| ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
 
