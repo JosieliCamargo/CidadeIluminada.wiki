@@ -11,6 +11,11 @@ O projeto Cidade Iluminada nasceu com a visão de aprimorar o progresso da ilumi
  Não é de hoje que a segurança é uma preocupação de todos, quem não se sente inseguro em passar por vias com pouca iluminação? ou pior, sem nenhuma iluminação ?
 Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de análise e desenvolvimento de sistemas da faculdade Cesusc, criaram o projeto Cidade Iluminada. Este projeto foi idealizado para o aperfeiçoamento das questões de segurança e expansão de cidades inteligentes.
  
+| *O problema é...* | Segurança pública e falta de iluminação. |
+| ----------- | ----------- |
+| *Que afeta...* | Um problema que afeta a população em geral. |
+| *O impacto disto é...*| Melhoria na qualidade da iluminação pública, Aperfeiçoamento no atendimento e segurança dos cidadãos . |
+| *A solução seria...* | Criar uma plataforma que direcione o(a) órgão público e viabilize  a informação de forma rápida e precisa para o órgão responsável através do mapeamento da cidades. Os usuários têm um papel de grande valia, pois irão enviar  feedbacks do serviço e também especificar pontos na cidade que não têm ou  precisam de iluminação, através de uma plataforma web e mobile .  . |
 ## 1.2 BUSINESS MODEL CANVAS
 
 ![modelcanvas](https://github.com/JosieliCamargo/imagens/blob/main/1.png)
