@@ -81,36 +81,36 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 
 ## 3.2 REQUISITOS FUNCIONAIS
 RF 01: O sistema deve permitir a captura de informação externas obtidas pelo 
- mapeamento feito por drone|
+ mapeamento feito por drone
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF 02: O sistema deve permitir que usuários sejam cadastrados, classificando-os como:
-usuário comum ou órgão público |
+RF 02: O sistema deve permitir que usuários sejam cadastrados, classificando-os como:
+usuário comum ou órgão público 
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF 03: O órgão público poderá avaliar os registros fotográficos, 
-submetidos ao sistema, das atividades realizadas pelos usuários |
+RF 03: O órgão público poderá avaliar os registros fotográficos, 
+submetidos ao sistema, das atividades realizadas pelos usuários 
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF 04: O sistema permitirá ao órgão público o cadastro, 
-a edição e exclusão de eventos do sistema ( verificar os eventos) |
+RF 04: O sistema permitirá ao órgão público o cadastro, 
+a edição e exclusão de eventos do sistema ( verificar os eventos) 
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RF 05: O sistema deve permitir o cadastro do usuário comum solicitando os seguintes
+RF 05: O sistema deve permitir o cadastro do usuário comum solicitando os seguintes
 campos:
 NOME COMPLETO:
 CPF:
 EMAIL:
 ENDEREÇO:
-DATA NASCIMENTO:|
+DATA NASCIMENTO:
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
- RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário.
+RF 06: O sistema deve permitir a submissão de registros fotográficos do evento feitos pelo usuário.
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
@@ -125,32 +125,32 @@ ENDEREÇO:|
 
 
 ## 3.3 REQUISITOS NÃO FUNCIONAIS
-|RNFT 01: O sistema deve ser desenvolvido utilizando plataforma web para o órgão público
- e versão mobile para usuário comum|
+RNFT 01: O sistema deve ser desenvolvido utilizando plataforma web para o órgão público
+ e versão mobile para usuário comum
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNFT 02: O front-end da plataforma web deve ser desenvolvido em React, e o back-end em NodeJS|
+RNFT 02: O front-end da plataforma web deve ser desenvolvido em React, e o back-end em NodeJS
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNFT 03: O sistema deve armazenar os dados em um banco de dados na nuvem (MongoDB atlas)|
+RNFT 03: O sistema deve armazenar os dados em um banco de dados na nuvem (MongoDB atlas)
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNF04- RNFT 04:  A interface deve ser agradável e de fácil utilização|
+RNF04- RNFT 04:  A interface deve ser agradável e de fácil utilização
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNFT 05: O sistema deve permitir autenticação do sistema com login e senha|
+RNFT 05: O sistema deve permitir autenticação do sistema com login e senha
 | ---------------- |
 |*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNFT 06: O sistema deve  permitir a redefinição de senha através do email cadastrado|
+RNFT 06: O sistema deve  permitir a redefinição de senha através do email cadastrado
 | ---------------- |
 |*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
 
-|RNFT 07: A versão mobile de ser desenvolvida utilizando React Native|
+RNFT 07: A versão mobile de ser desenvolvida utilizando React Native
 | ---------------- |
 |*Prioridade:* (  ) Desejável ( x ) Essencial ( ) Importante|
 
