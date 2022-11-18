@@ -8,7 +8,7 @@ O projeto Cidade Iluminada nasceu com a visão de aprimorar o progresso da ilumi
 
 
 ## 1.1 MOTIVAÇÃO
- Não é de hoje que a segurança é uma preocupação de todos, quem não se sente inseguro em passar por vias com pouca iluminação? , ou pior, sem nenhuma iluminação ?
+ Não é de hoje que a segurança é uma preocupação de todos, quem não se sente inseguro em passar por vias com pouca iluminação? ou pior, sem nenhuma iluminação ?
 Pensando nisso, as alunas Josieli Camargo e Rhaísa Soares, alunas no curso de análise e desenvolvimento de sistemas da faculdade Cesusc, criaram o projeto Cidade Iluminada. Este projeto foi idealizado para o aperfeiçoamento das questões de segurança e expansão de cidades inteligentes.
  
 ## 1.2 BUSINESS MODEL CANVAS
@@ -32,33 +32,33 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 
 
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
-**Especificação de Requisitos**
+1.**Especificação de Requisitos**
 
-1.Engenharia de Sistema 
+. Engenharia de Sistema 
 
-2.Análise de Requisitos 
+.Análise de Requisitos 
  
-3.Especificação de Sistema
+.Especificação de Sistema
 
-**Projeto de Sistema**
+2.**Projeto de Sistema**
 
-Projeto Arquitetural
+.Projeto Arquitetural
 
-Projeto de Interface
+.Projeto de Interface
 
-Projeto Detalhado
+.Projeto Detalhado
 
-**Programação (Codificação)**
+3.**Programação (Codificação)**
 
-Codificação
+.Codificação
 
-**Verificação e Integração (Verificação)**
+4.**Verificação e Integração (Verificação)**
 
-Teste de Unidade e Módulo
+.Teste de Unidade e Módulo
 
-Integração
+.Integração
 
-**Manutenção e Evolução**
+5.**Manutenção e Evolução**
 
 # 3 ESPECIFICAÇÃO DE REQUISITOS
 
@@ -143,19 +143,19 @@ ENDEREÇO:|
 
 
 ## 3.4 REGRAS DE NEGÓCIO
-O software  somente será entregue ao órgão público que realizar o pagamento.
+1.O software  somente será entregue ao órgão público que realizar o pagamento.
              
-Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito.
+2.Serão aceitos pagamentos em dinheiro, cartões de crédito, cartão de débito.
 
-As informações serão atualizadas semanalmente para o órgão público.
+3.As informações serão atualizadas semanalmente para o órgão público.
                    
-O mapeamento será feito através de drones.
+4.O mapeamento será feito através de drones.
                    
-O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.
+5.O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo.
                 
-Tratamento dos dados
+6.Tratamento dos dados
                   
-Segurança de dados 
+7.Segurança de dados 
 
 
 
