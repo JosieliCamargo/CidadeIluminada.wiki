@@ -34,11 +34,11 @@ O preço final do produto irá passar por mais pesquisas para ser definido.
 # 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
 **Especificação de Requisitos**
 
-Engenharia de Sistema 
+1.Engenharia de Sistema 
 
-Análise de Requisitos 
+2.Análise de Requisitos 
  
-Especificação de Sistema
+3.Especificação de Sistema
 
 **Projeto de Sistema**
 
@@ -83,6 +83,7 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 |RF 01: O sistema deve permitir a captura de informação externas obtidas pelo mapeamento feito por drone|
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
+
 |RF 02: O sistema deve permitir que usuários sejam cadastrados, classificando-os como:usuário comum ou órgão público| 
 | ---------------- |
 |*Prioridade:* ( ) Desejável ( x ) Essencial ( ) Importante|
